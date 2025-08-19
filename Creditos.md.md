@@ -1,4 +1,4 @@
-##6. Créditos
+## 6. Créditos
 
 Este proyecto fue desarrollado de manera colaborativa por:
 
