@@ -8,7 +8,10 @@
 - **D (Dependency Inversion):** El sistema depende de **interfaces y abstracciones**, no de implementaciones concretas, facilitando la escalabilidad y mantenibilidad.  
 
 ## Patrones de diseño utilizados
-- **Abstract Factory:** Se utiliza para la creación de objetos relacionados (productos y proveedores) sin acoplar el código a clases concretas.  
+- **Abstract Factory:** Se utiliza
+<img width="860" height="1547" alt="Untitled Diagram drawio (1)" src="https://github.com/user-attachments/assets/8f584089-0c70-4694-a8e7-bda4f3f04673" />
+<img width="860" height="1547" alt="Untitled Diagram drawio (1)" src="https://github.com/user-attachments/assets/a6d66c0c-98e0-4f25-9bd7-17e4df5b3e48" />
+ para la creación de objetos relacionados (productos y proveedores) sin acoplar el código a clases concretas.  
 - **Factory Method:** Permite a las subclases decidir qué tipo de objeto crear, facilitando la extensión del sistema con nuevos productos o proveedores en el futuro.  
 
 ## Diagramas UML
