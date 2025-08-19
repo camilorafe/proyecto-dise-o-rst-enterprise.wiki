@@ -36,6 +36,7 @@ El diseño de clases incluye los siguientes elementos:
 - Patrón **Observer** aplicado para mantener actualizado el inventario y generar alertas/reportes cuando cambie el stock.  
 
 ![Diagrama UML](img/diagrama.png)
-<img width="860" height="1547" alt="Untitled Diagram drawio (1)" src="https://github.com/user-attachments/assets/8f584089-0c70-4694-a8e7-bda4f3f04673" />
+
 
 ➡️ [Siguiente: Implementación](Implementacion.md)
+![Imagen de WhatsApp 2025-08-18 a las 21 21 52_d516f7ea](https://github.com/user-attachments/assets/e6d47f33-2bec-4c7b-91c8-fa23fb326369)
