@@ -1,11 +1,29 @@
 # 3. Diseño de Software
 
 ## Principios **SOLID**
-- **S (Single Responsibility):** Cada clase tiene una responsabilidad clara (ej. `Producto` gestiona datos del producto, `Proveedor` maneja abastecimiento, `Observer` se encarga de actualizaciones del stock).  
-- **O (Open/Closed):** El sistema es abierto a extensiones (agregar nuevos tipos de productos, reportes, alertas) sin modificar el código existente.  
-- **L (Liskov Substitution):** Las interfaces (`Producto`, `Proveedor`, `Cliente`, `Observer`) permiten intercambiar implementaciones concretas sin afectar el comportamiento del sistema.  
-- **I (Interface Segregation):** Se definen interfaces específicas (ej. `Observer`, `Cliente`, `Proveedor`) evitando que las clases implementen métodos que no necesiten.  
-- **D (Dependency Inversion):** El sistema depende de **interfaces y abstracciones**, no de implementaciones concretas, facilitando la escalabilidad y mantenibilidad.  
+
+En este proyecto, los principios SOLID se consideran como guía para el diseño.  
+Al inicio no todos se aplican de manera estricta, pero se busca que el sistema crezca manteniendo una base ordenada y fácil de extender.  
+
+### S (Single Responsibility Principle)
+- **Actualmente:** Cada clase o interfaz tiene un objetivo claro (ejemplo: `Producto` almacena información de un ítem, `Proveedor` gestiona abastecimiento, `ReporteAuditoria` solo genera registros).  
+- **A futuro:** Se intentará evitar que una clase maneje múltiples tareas, separando responsabilidades. Por ejemplo, si más adelante se necesita generar reportes en PDF, se implementará una clase dedicada a ese formato en lugar de sobrecargar `ReporteAuditoria`.  
+
+### O (Open/Closed Principle)
+- **Actualmente:** El sistema se diseñó con interfaces que permiten añadir nuevas implementaciones (ejemplo: distintos tipos de `Producto` o `Proveedor`).  
+- **A futuro:** Cuando se amplíe la aplicación (por ejemplo, inventarios para diferentes negocios como farmacias o tiendas), se podrán extender las clases existentes creando nuevas implementaciones, sin necesidad de modificar el código base.  
+
+### L (Liskov Substitution Principle)
+- **Actualmente:** Todas las clases que implementan una interfaz (`Producto`, `Proveedor`, `Observer`) pueden intercambiarse sin afectar el resto del sistema.  
+- **A futuro:** Se mantendrá este principio creando siempre nuevas clases que respeten la misma interfaz, asegurando compatibilidad y evitando errores al sustituir componentes.  
+
+### I (Interface Segregation Principle)
+- **Actualmente:** Las interfaces están diseñadas con métodos específicos y no obligan a implementar funcionalidades innecesarias (ejemplo: `Observer` solo define la actualización de cambios en el inventario).  
+- **A futuro:** Si surgen nuevas funciones (ej. notificaciones por correo o SMS), se crearán interfaces más pequeñas y enfocadas en lugar de añadir métodos innecesarios a una interfaz existente.  
+
+### D (Dependency Inversion Principle)
+- **Actualmente:** El sistema ya depende de interfaces y no de clases concretas, lo que reduce el acoplamiento.  
+- **A futuro:** Esto permitirá sustituir implementaciones sin modificar el resto del código (ejemplo: cambiar la lógica de almacenamiento local a una base de datos en la nube sin alterar las clases que consumen esos datos).  
 
 ## Patrones de diseño utilizados
 - **Abstract Factory:** Se utiliza para la creación de objetos relacionados (productos y proveedores) sin acoplar el código a clases concretas.  
