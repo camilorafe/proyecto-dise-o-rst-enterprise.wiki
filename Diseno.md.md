@@ -41,4 +41,4 @@ El diseño de clases incluye los siguientes elementos:
 ➡️ [Siguiente: Implementación](Implementacion.md)
 ![Imagen de WhatsApp 2025-08-18 a las 21 21 52_d516f7ea](https://github.com/user-attachments/assets/e6d47f33-2bec-4c7b-91c8-fa23fb326369)
 
-WhatsApp Video 2025-11-18 at 23.02.21_17cd31af.mp4
+https://github.com/camilorafe/proyecto-dise-o-rst-enterprise/blob/06a3728517f2823beab279ecca8432ed886db4fb/WhatsApp%20Video%202025-11-18%20at%2023.02.21_17cd31af.mp4
